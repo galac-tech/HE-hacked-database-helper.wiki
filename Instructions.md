@@ -1,9 +1,14 @@
+# IMPORTANT NOTES
+
+> **13.06.2016**
+>#### If you are using older version with the full code then we strongly suggest you to change out to the new one given below instead as this will receive automatic updates compared to the ones with full code copy pasted!
+
 # Installation
 
 ```javascript
 // ==UserScript==
 // @name         Hacked Database Helper
-// @version      0.1
+// @version      1.3
 // @description  Helps with your Hacked Database in Hacker Experience 1
 // @author       MacHacker
 // @match        https://legacy.hackerexperience.com/list*
