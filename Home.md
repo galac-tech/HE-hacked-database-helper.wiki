@@ -1,4 +1,4 @@
-# Welcome to Hacker Experience HDB plugin wiki!
+# Welcome to HE1 hacked database plugin wiki!
 
 Given plugin will give your hacked database IP entries section more options which are listed below
 
