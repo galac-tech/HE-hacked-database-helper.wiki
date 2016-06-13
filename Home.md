@@ -1,4 +1,4 @@
-# Welcome to HE1 hacked database plugin wiki!
+# Welcome to the HE1 HDB plugin wiki!
 
 Given plugin will give your hacked database IP entries section more options which are listed below
 
