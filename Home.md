@@ -1,6 +1,6 @@
 # Welcome to Hacker Experience HDB plugin wiki!
 
-This is a small script that retouches your hacked database to give it a better look and more options overall
+Given plugin will give your hacked database more options which are listed below
 
 Features:
   * Load multiple pages at once
