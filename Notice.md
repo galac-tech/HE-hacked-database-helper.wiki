@@ -1,1 +1,0 @@
-This script has been currently unofficially approved by moderators! Take a look for yourself [here](https://forum.hackerexperience.com/viewtopic.php?f=18&t=8369#p40912)
