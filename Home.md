@@ -1,5 +1,7 @@
 # Welcome to Hacker Experience HDB plugin wiki!
 
+This is a small script that retouches your hacked database to give it a better look and more options overall
+
 Features:
   * Load multiple pages at once
     * You can scroll down and load the pages one by one
@@ -22,3 +24,10 @@ Features:
     * Add IP as a favorite for easier finding later
     * Remove IP from favorites
   * More features to come...
+
+
+
+Contributor|Action
+-----|-----
+[MacHacker](https://legacy.hackerexperience.com/profile?id=494249)|Original coder
+[GeneralFranklin](https://legacy.hackerexperience.com/profile?id=505030)|Wiki writer
