@@ -1,11 +1,5 @@
 # Welcome to Hacker Experience HDB plugin wiki!
 
->######IMPORTANT
->Plugin is currently designed to only work with he given URL: https://legacy.hackerexperience.com/index.php
-
->*Future translations might happen though we are not promising anything*
-This is a small script that will add few new features to your Hacked Database.
-
 Features:
   * Load multiple pages at once
     * You can scroll down and load the pages one by one
