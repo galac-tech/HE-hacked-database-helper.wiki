@@ -28,5 +28,3 @@ Features:
     * Add IP as a favorite for easier finding later
     * Remove IP from favorites
   * More features to come...
-
->This script has been unofficially approved by moderators! Take a look for yourself [here](https://forum.hackerexperience.com/viewtopic.php?f=18&t=8369#p40912)
