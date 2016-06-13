@@ -1,5 +1,5 @@
 >######IMPORTANT
->Plugin is currently designed to only work with he given URL: https://legacy.hackerexperience.com/index.php
+>Plugin is currently designed to only work with he given URL: https://legacy.hackerexperience.com
 
 >*Future translations might happen though we are not promising anything*
 This is a small script that will add few new features to your Hacked Database.
