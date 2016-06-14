@@ -1,6 +1,6 @@
 # Welcome to the HE1 HDB plugin wiki!
 
-Given plugin will give your hacked database IP entries section more options which are listed below
+This plugin will give your hacked database IP entries section more options which are listed below
 
 Features:
   * Load multiple pages at once
