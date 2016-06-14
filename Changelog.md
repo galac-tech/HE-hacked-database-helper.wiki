@@ -17,3 +17,6 @@
     * You can now use the buttons on the right side to change virus type on the server you have more than 1 virus installed
     * Added login button under the IP. (_By a press of a button it will now log you into the selected IP._)
     * Added ability to add IP entry as favorite for easier lookup later
+* __Update 1.3.1__
+    * Search option has been retouched
+    * Added ability to search for IP addresses that have an odd internet speed
