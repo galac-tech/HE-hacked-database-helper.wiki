@@ -8,7 +8,7 @@
 ```javascript
 // ==UserScript==
 // @name         Hacked Database Helper
-// @version      1.3.2
+// @version      0.1
 // @description  Helps with your Hacked Database in Hacker Experience 1
 // @author       MacHacker
 // @match        https://legacy.hackerexperience.com/list*
