@@ -1,22 +1,24 @@
 # Changelog
 
-* __Initial release v0.1__
-    * Plugin loads next page with IP entries as you scroll down
-* __Update v1.1.2__
-    * Plugin can now read on which page you are and makes sure to pick the next page when scrolling down instead of page 2
+* __Initial release 0.1__
+    * __Addition:__ plugin loads next page with IP entries as you scroll down
+* __Update 1.1.2__
+    * __Fix:__ plugin can now read on which page you are and makes sure to pick the next page when scrolling down instead of page 2
 * __Update 1.1.3__
-    * Plugin now doesn't confuse bank account entries with IP entries in your hacked database and doesn't load IP list when scrolling through bank account entries
+    * __Fix:__ plugin now doesn't confuse bank account entries with IP entries in your hacked database and doesn't load IP list when scrolling through bank account entries
 * __Update 1.2__
-    * Added new button to load all IP entries at once
-    * Added sorting system so you can now sort your HDB to show only entries with a specific internet speed
+    * __Addition:__ new button to load all IP entries at once
+    * __Addition:__ sorting system so you can now sort your HDB to show only entries with a specific internet speed
 * __Update 1.2.1__
-    * Sorting system has now been fixed, you can now search for a different internet speed without the need of refreshing the page
-    * Pages are now in order
-    * Repeats have been removed
+    * __Fix:__ you can now search for a different internet speed without the need of refreshing the page
+    * __Fix:__ Pages are now in order
+    * __Fix:__ Repeats have been removed
 * __Update 1.3__
-    * You can now use the buttons on the right side to change virus type on the server you have more than 1 virus installed
-    * Added login button under the IP. (_By a press of a button it will now log you into the selected IP._)
-    * Added ability to add IP entry as favorite for easier lookup later
+    * __Fix:__ you can now use the buttons on the right side to change virus type on the server you have more than 1 virus installed
+    * __Addition:__ login button under the IP. (_By a press of a button it will now log you into the selected IP._)
+    * __Addition:__ ability to add IP entry as favorite for easier lookup later
 * __Update 1.3.2__
-    * Search option has been retouched
-    * Added ability to search for IP addresses that have an odd internet speed
+    * __Fix:__ search option has been retouched
+    * __Addition:__ ability to search for IP addresses that have an odd internet speed (_Usually IPs that have been DDoSed and lost some of their internet speed but not all of it_)
+* __Update 1.3.3__
+    * __Fix:__ script now works in Mozilla Firefox
