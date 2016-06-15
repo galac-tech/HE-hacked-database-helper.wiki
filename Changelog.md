@@ -22,3 +22,5 @@
     * __Addition:__ ability to search for IP addresses that have an odd internet speed (_Usually IPs that have been DDoSed and lost some of their internet speed but not all of it_)
 * __Update 1.3.3__
     * __Fix:__ script now works in Mozilla Firefox
+* __Update 1.3.4__
+    * __Fix:__ update 1.3.3 broke the script for Google Chrome but it has been fixed now and everything is working again
