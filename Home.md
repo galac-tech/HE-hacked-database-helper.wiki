@@ -26,9 +26,9 @@ Features:
     * Remove IP from favorites
   * More features to come...
 
->Make sure to frequently check the [changelog](https://github.com/galac-tech/HE-hacked-database-helper/wiki/changelog) to stay up to date with current version
+>Make sure to frequently check the [changelog]https://github.com/galac-tech/HE-hacked-database-helper/wiki/Changelog#changelog) to stay up to date with current version
 
-Contributor|Action
+Original Contributor|Action
 -----|-----
 [MacHacker](https://legacy.hackerexperience.com/profile?id=494249)|Original coder
 [GeneralFranklin](https://legacy.hackerexperience.com/profile?id=505030)|Wiki writer
