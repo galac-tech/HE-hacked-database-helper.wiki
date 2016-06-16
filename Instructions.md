@@ -8,10 +8,10 @@
 ```javascript
 // ==UserScript==
 // @name         Hacked Database Helper
-// @version      0.1
+// @version      1.3.5
 // @description  Helps with your Hacked Database in Hacker Experience 1
 // @author       MacHacker
-// @match        https://legacy.hackerexperience.com/list*
+// @match        https://*.hackerexperience.com/list*
 // @grant        none
 // @require      http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js
 // ==/UserScript==
