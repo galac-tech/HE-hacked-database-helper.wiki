@@ -26,3 +26,5 @@
     * __Fix:__ update 1.3.3 broke the script for Google Chrome but it has been fixed now and everything is working again
 * __Update 1.3.5__
     * __Addition:__ support added for https://en.hackerexperience.com and https://br.hackerexperience.com (this update was not fully automatic and you have to check install [guide](hhttps://github.com/galac-tech/HE-hacked-database-helper/wiki/Instructions#installation) for the latest 1.3.5 code)
+* __Update 1.3.6__
+    * __Fix:__ fixed the ability to change virus type when all pages are loaded
